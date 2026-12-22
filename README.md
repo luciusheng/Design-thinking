@@ -19,15 +19,17 @@ This repository contains the report, reflections and supporting materials for As
 ---
 ## Repository Structure
 * `content/` 
-  * `cover-page.pdf` – Official assignment cover page
-  * `hots-explaination.md` – Explanation of Higher-Order Thinking Skills (HOTS)
-  * `real-life-applications` – Real-life applications of creative thinking
-  * `speakers-experience.md` – Summary of Dr. Zahari Othman's talk and experience
-  * `thinking-definitions.md` – Definitions of critical, creative, mathematical, and scientific thinking
+  * `cover-page.pdf`
+  * `introduction.md`
+  * `design-thinking-steps.md`
+  * `problem,solution-and-team-working.md`
+  * `design-thinking-assessment-points.md`
+  * `design-thinking-evidence.md`
 * `report/`
-  * `members-reflections.md` – Individual reflections from each group member
-  * `references.md` – List of academic references and sources
-   * `README.md`-overview, group details and log activity 
+  * `members-reflections.md`
+  * `conclusion.md`
+  * `references.md` 
+  * `README.md`
 ---
 ## Log activity
 
