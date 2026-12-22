@@ -34,4 +34,5 @@ This repository contains the report, reflections and supporting materials for As
 ## Log activity
 
 | No | Date | Member | Task | Source / search / AI prompt used | Output / GitHub link |
+
 | 1 | 22/12 | Lucius Heng | Create the GitHub repository and set up repository structure(content/ and report/ ) | based on design thinking project | https://github.com/luciusheng/Design-thinking/edit/main/README.md |
