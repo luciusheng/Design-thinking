@@ -33,6 +33,14 @@ This repository contains the report, reflections and supporting materials for De
 ---
 ## Log activity
 
-| No | Date | Member | Task | Source / search / AI prompt used | Output / GitHub link |
-|----|------|--------|------|----------------------------------|----------------------|
-| 1 | 22/12 | Lucius Heng | Create the GitHub repository and set up repository structure(content/ and report/ ) | based on design thinking project | https://github.com/luciusheng/Design-thinking |
+|PROJECT – DESIGN THINKING: CASE STUDY FROM OR TECH
+Group code: S0X-GX
+Log activity
+
+| No | Date | Phase | Member | Task | Source / search / AI prompt used | Output / GitHub link |
+|----|------|-------|--------|------|----------------------------------|----------------------|
+| 1  |   22/12   |       |  Lucius HENG      |  Create the GitHub repository and set up repository structure(content/ and report/ )    |  based on design thinking project  |  https://github.com/luciusheng/Design-thinking     |
+| 2  |      |       |        |      |                                  |                      |
+| 3  |      |       |        |      |                                  |                      |
+| 4  |      |       |        |      |                                  |                      |
+
