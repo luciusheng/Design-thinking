@@ -33,7 +33,7 @@ This repository contains the report, reflections and supporting materials for De
 ---
 ## Log activity
 
-|PROJECT – DESIGN THINKING: CASE STUDY FROM OR TECH
+PROJECT – DESIGN THINKING: CASE STUDY FROM OR TECH
 Group code: S03-G2
 Log activity
 
