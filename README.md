@@ -7,7 +7,7 @@
 **Lecturer:** *Assoc. Prof. Dr. Mohd Shahizan Othman*
 
 ## Overview
-This repository contains the report, reflections and supporting materials for Assignment 1 based on the Industry Talk on **Creative Thinking** delivered by Dr. Zahari Othman.
+This repository contains the report, reflections and supporting materials for Design Thinking
 
 ## Group Members
 | Name | Matric Number |
