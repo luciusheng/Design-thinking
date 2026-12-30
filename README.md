@@ -34,7 +34,7 @@ This repository contains the report, reflections and supporting materials for De
 ## Log activity
 
 |PROJECT – DESIGN THINKING: CASE STUDY FROM OR TECH
-Group code: S0X-GX
+Group code: S03-G2
 Log activity
 
 | No | Date | Phase | Member | Task | Source / search / AI prompt used | Output / GitHub link |
