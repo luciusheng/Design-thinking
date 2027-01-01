@@ -41,8 +41,10 @@ Log activity
 |----|------|-------|--------|------|----------------------------------|----------------------|
 | 1| 18/12| Empathize| Nur Salihah|Recorded the interview| Field interview| Video Design Thinking|
 | 2| 18/12 | Empathize |  | | | |
-| 3 |   22/12   |       |  Lucius HENG      |  Create the GitHub repository and set up repository structure(content/ and report/ )    |  based on design thinking project  |  https://github.com/luciusheng/Design-thinking     |
-| 4 |  22/12    |  Ideate     | Nur Salihah       | Brainstorming      |                                  |                      |
-| 3  |      |       |        |      |                                  |                      |
-| 4  |      |       |        |      |                                  |                      |
+|3||20/12| Transition: Empathize to Define |Nur Salihah| Do assessment point| |Report|
+| 4|   22/12   |       |  Lucius HENG      |  Create the GitHub repository and set up repository structure(content/ and report/ )    |  based on design thinking project  |  https://github.com/luciusheng/Design-thinking     |
+| 5| 22/12| Transition: Define to Ideate| Nur Salihah|Do assessment point||Report
+| 6 |  22/12    |  Ideate     | Nur Salihah       | Comparing Telegram and website   |  Brainstorming with team members |   Report                   |
+| 7  |  25/12    |   Transition:Ideate to Prototype    |   Nur Salihah     |  Assessment point    |     |  Report              |
+| 8 |      |       |        |      |                                  |                      |
 
