@@ -39,8 +39,10 @@ Log activity
 
 | No | Date | Phase | Member | Task | Source / search / AI prompt used | Output / GitHub link |
 |----|------|-------|--------|------|----------------------------------|----------------------|
-| 1  |   22/12   |       |  Lucius HENG      |  Create the GitHub repository and set up repository structure(content/ and report/ )    |  based on design thinking project  |  https://github.com/luciusheng/Design-thinking     |
-| 2  |      |       |        |      |                                  |                      |
+| 1| 18/12| Empathize| Nur Salihah|Recorded the interview| Field interview| Video Design Thinking|
+| 2| 18/12 | Empathize |  | | | |
+| 3 |   22/12   |       |  Lucius HENG      |  Create the GitHub repository and set up repository structure(content/ and report/ )    |  based on design thinking project  |  https://github.com/luciusheng/Design-thinking     |
+| 4 |  22/12    |  Ideate     | Nur Salihah       | Brainstorming      |                                  |                      |
 | 3  |      |       |        |      |                                  |                      |
 | 4  |      |       |        |      |                                  |                      |
 
